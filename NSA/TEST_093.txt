@@ -1,0 +1,2 @@
+PASS local fonts: regular and bold available before sign-in
+PASS UI093: role-specific shortcuts and navigation, search, share/read display, independent application confirmation
